@@ -29,7 +29,7 @@ h2{margin:0 0 .75rem;font-size:1.3rem}
 .meta{display:flex;gap:1rem;align-items:center;flex-wrap:wrap;font-size:.85rem;color:var(--muted)}
 .lang{display:inline-flex;align-items:center;gap:.35rem}
 .dot{width:10px;height:10px;border-radius:50%;display:inline-block}
-.dot.py{background:#3572A5}.dot.html{background:#e34c26}
+.dot.py{background:#3572A5}.dot.html{background:#e34c26}.dot.rs{background:#dea584}
 .go{margin-left:auto;color:var(--cyan);font-weight:600}
 footer{text-align:center;color:var(--muted);font-size:.85rem;padding:2rem 1rem;border-top:1px solid var(--line)}
 @media (max-width:520px){.hero{padding-top:2.5rem}.logo{width:150px;height:150px}.go{margin-left:0}}
